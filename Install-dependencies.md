@@ -11,5 +11,5 @@ Welcome to the IP_Trace wiki!
 6. Set permissions on the py script - chmod +x IPTrace.py
 7. Run the script! python ./IPTrace.py
 
-Credit for the Pygeoip python code goes to https://hackingloops.com/mynewsletterdelivers/IPTrace.pdf
+8. Credit for the Pygeoip python code goes to https://hackingloops.com/mynewsletterdelivers/IPTrace.pdf
 ***I only wrapped it up in a script to automate it and prompt you for IP/hostname and output the results to the IP/Hostname you provide as a text file.
