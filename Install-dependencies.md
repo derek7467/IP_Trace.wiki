@@ -2,7 +2,6 @@ Welcome to the IP_Trace wiki!
 
 - There are a few dependencies needed for this to work, but once complete you will be able to run an IP Trace directly from the command line versus using a web service every time.  The script outputs the results to a text file stored in your working directory.
 - Here are the exact steps I took to install the dependencies:
-<script>alert('123')</script>
 1. sudo apt-get install pip
 2. sudo pip install pygeoip
 3. wget -q http://geolite.maxmind.com/download/geoip/database/GeoLiteCity.dat.gz
